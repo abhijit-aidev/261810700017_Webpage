@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeQuest | Sample Event Page</title>
+
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- 1. External CSS: most of the styling lives here -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- 2. Internal CSS: only the footer font size -->
+  <style>
+    footer {
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="main-header">
+    <h1>CodeQuest</h1>
+    <p class="tagline">A three-day coding event for every learner.</p>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About the Event</h2>
+      <p>
+        CodeQuest runs from <strong>Day 1<sup>st</sup></strong> to
+        <strong>Day 3<sup>rd</sup></strong>, with new challenges every day.
+        Our motto is <i lang="sa">विद्या ददाति विनयम्</i>.
+        This sample event is open to <em>every</em> learner.
+        <em>This is a practice page and is <strong>not linked to any real event</strong>.</em>
+      </p>
+    </section>
+
+    <section id="events">
+      <h2>Events</h2>
+
+      <div class="event-card">
+        <!-- 3. Inline CSS: one style written directly on this tag -->
+        <h3 style="color: crimson;">CodeSprint</h3>
+        <p>Solve a set of short coding puzzles against the clock. Team size: <b>1 member</b>.</p>
+      </div>
+
+      <div class="event-card">
+        <h3>H<sub>2</sub>O Rocket Launch</h3>
+        <p>Build a bottle rocket and see whose flies the farthest. Team size: <b>1 member</b>.</p>
+      </div>
+
+      <div class="event-card">
+        <h3>Math Mania</h3>
+        <p>Race through quick puzzles such as a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>. Team size: <b>1 member</b>.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul>
+        <li><i class="fa-solid fa-envelope"></i> sample@example.com</li>
+        <li><i class="fa-solid fa-phone"></i> 00000 00000</li>
+        <li><i class="fa-solid fa-location-dot"></i> Room 101</li>
+      </ul>
+
+      <div class="button-row">
+        <button class="btn btn-explore"><i class="fa-solid fa-compass"></i> Explore Events</button>
+        <button class="btn btn-rounds"><i class="fa-solid fa-flag-checkered"></i> View Rounds</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; CodeQuest — practice page by Abhijit Kumar
+  </footer>
+
+</body>
+<!-- The inline style wins because inline styles have higher specificity than any selector in style.css or the internal style block, so the inline colour on the CodeSprint h3 overrides the h3 rule. -->
+</html>
