@@ -1,4 +1,3 @@
-# 261810700017_Webpage
 CodeQuest Sample Event Page
 
 Name: Abhijit Kumar
