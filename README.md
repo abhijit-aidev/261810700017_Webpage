@@ -1,4 +1,4 @@
-#CodeQuest Sample Event Page
+CodeQuest Sample Event Page
 
 Name: Abhijit Kumar
 Registration No: 261810700017
