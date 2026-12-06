@@ -5,13 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CodeQuest | Sample Event Page</title>
 
-  <!-- Font Awesome icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-  <!-- 1. External CSS: most of the styling lives here -->
   <link rel="stylesheet" href="style.css">
 
-  <!-- 2. Internal CSS: only the footer font size -->
   <style>
     footer {
       font-size: 0.9rem;
@@ -41,7 +38,6 @@
       <h2>Events</h2>
 
       <div class="event-card">
-        <!-- 3. Inline CSS: one style written directly on this tag -->
         <h3 style="color: crimson;">CodeSprint</h3>
         <p>Solve a set of short coding puzzles against the clock. Team size: <b>1 member</b>.</p>
       </div>
@@ -77,5 +73,4 @@
   </footer>
 
 </body>
-<!-- The inline style wins because inline styles have higher specificity than any selector in style.css or the internal style block, so the inline colour on the CodeSprint h3 overrides the h3 rule. -->
 </html>
